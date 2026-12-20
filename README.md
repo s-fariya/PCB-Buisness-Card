@@ -1,4 +1,4 @@
-# NFC Hacker Card
+# NFC Buisness Card
 
 A business card that is also a working NFC tag. Tap it on a phone and it opens a link. It also harvests power from the phone to light up an LED. Designed in EasyEDA for the Hack Club hacker card workshop.
 
