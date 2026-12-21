@@ -12,14 +12,25 @@ The NFC chip (NT3H2111W0FHKH) stores a URL and gets its power from the phone's N
 
 ## Bill of materials
 
-| Ref | Qty | Part | Notes |
-|---|---|---|---|
-| U1 | 1 | NT3H2111W0FHKH NFC chip | Stores the URL and harvests power |
-| LED1 | 1 | ~2V LED | |
-| R1 | 1 | 47Ω resistor | Current limit for the LED |
-| C1 | 1 | 220nF capacitor | Connected between VOUT and GND |
-| - | 1 | NFC antenna | Not a part: copper traces on the PCB |
+| Ref | Qty | Part | Package | LCSC | Notes |
+|---|---|---|---|---|---|
+| U1 | 1 | NXP NT3H2111W0FHKH NFC chip | XQFN-8 (1.6x1.6) | [C710403](https://www.lcsc.com/product-detail/C710403.html) | Stores the URL and harvests power (Extended part) |
+| LED1 | 1 | KT-0805Y yellow LED (~2V) | 0805 | [C2296](https://www.lcsc.com/product-detail/C2296.html) | Lights up when a phone is nearby |
+| R1 | 1 | UNI-ROYAL 0603WAF470JT5E 47Ω resistor | 0603 | [C23182](https://www.lcsc.com/product-detail/C23182.html) | Current limit for the LED |
+| C1 | 1 | Samsung CL10B224KA8NNNC 220nF capacitor | 0603 | [C21120](https://www.lcsc.com/product-detail/C21120.html) | Connected between VOUT and GND |
+| - | 1 | NFC antenna | - | - | Not a part: copper traces on the PCB |
 
+The full cost breakdown is in [`BOM.csv`](BOM.csv).
+
+### Cost summary (5 boards, assembled by JLCPCB)
+
+| Item | Cost |
+|---|---|
+| Bare PCB (2 layers, black, HASL with lead) | $4.00 |
+| Economic PCBA (parts and assembly fees) | $16.78 |
+| Shipping | $19.00 |
+| Discount | -$10.78 |
+| **Total** | **$29.00** |
 ## Schematic
 
 ![Schematic](schematic-nfc.png)
@@ -41,9 +52,8 @@ The design rule check shows a few errors around the antenna's inner corner and e
 
 ## Files
 
-- `gerber/` : Gerber zip for manufacturing
+- `Gerber/` : Gerber zip for manufacturing
 - `hardware/` : EasyEDA source file
-- `images/` : screenshots
 
 ## Writing a URL to the card
 
