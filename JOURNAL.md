@@ -1,5 +1,5 @@
 ---
-title: "https://github.com/s-fariya/PCB-Buisness-Card"
+title: "NFC-Buisness-Card"
 github: "https://github.com/s-fariya/PCB-Buisness-Card"
 description: "NFC business card: a PCB that sends your link to any phone that taps it! "
 created_at: "2026-12-18"
