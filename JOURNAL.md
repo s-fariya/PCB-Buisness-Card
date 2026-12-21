@@ -73,10 +73,9 @@ I still have some DRC warnings around the antenna footprint. Someone else's boar
 
 Next, when the board arrives, I'll write my URL to the chip with an NFC app, test it with a phone, and update the README with the result.
 
-![](https://fabricate.hackclub-assets.com/aa91afec7955cdeea14ed913e26ffa2e4ab765bfe70bb0258e7e92f52f7e652d/image-png/image.png)
+![](https://fabricate.hackclub-assets.com/38e8d7b2e6781819dd64d89acdd4d45dcb0d033dba76641dcc73274cdb0af6d9/image-png/image.png)
 ![](https://fabricate.hackclub-assets.com/30ddec447337f50073f194550e28822c7f2614ed167a42d134279624a610bf31/image-png/image.png)
 ![](https://fabricate.hackclub-assets.com/9a51f673867ecb96443e6fe2185adeb4fd75a0ff669ee207c4e6b63c230937d8/image-png/image.png)
 ![](https://fabricate.hackclub-assets.com/e30d70225865035b579c8f3dc879aba34b90de657aa5629ea0cd81cd285142ec/image-png/1797825236616_image.png)
 
 **Total time spent: 2h**
-
