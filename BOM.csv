@@ -1,11 +1,6 @@
-# Bill of materials: NFC Business Card
-
-| Ref | Qty | Part | Package | LCSC part # | Link |
-|---|---|---|---|---|---|
-| U1 | 1 | NXP NT3H2111W0FHKH NFC chip | XQFN-8 (1.6x1.6) | C710403 | [LCSC](https://www.lcsc.com/product-detail/C710403.html) |
-| LED1 | 1 | ~2V LED (workshop uses 17-21SUYC/TR8) | check your footprint | C2296 | [LCSC](https://www.lcsc.com/product-detail/C2296.html) |
-| R1 | 1 | 47Ω resistor | check your footprint | (fill in) | (fill in) |
-| C1 | 1 | 220nF capacitor | check your footprint | (fill in) | (fill in) |
-| - | 1 | NFC antenna | not a part | - | copper traces on the PCB |
-
-Parts are from the JLCPCB/LCSC library so they can be assembled by JLCPCB.
+Ref,Qty,Part,Package,LCSC part #,Link
+U1,1,NXP NT3H2111W0FHKH NFC chip,XQFN-8 (1.6x1.6),C710403,https://www.lcsc.com/product-detail/C710403.html
+LED1,1,~2V LED (17-21SUYC/TR8),check your footprint,C2296,https://www.lcsc.com/product-detail/C2296.html
+R1,1,47 ohm resistor,check your footprint,,
+C1,1,220nF capacitor,check your footprint,,
+-,1,NFC antenna,not a part,,copper traces on the PCB
