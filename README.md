@@ -53,7 +53,8 @@ The design rule check shows a few errors around the antenna's inner corner and e
 ## Files
 
 - `Gerbers/` : Gerbers zip for manufacturing
-- `hardware/` : EasyEDA source file
+- `pcb/` : EasyEDA source file
+- `images/` : Screenshots
 
 ## Writing a URL to the card
 
