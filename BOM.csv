@@ -1,8 +1,8 @@
 Item,Qty,Supplier,Unit cost,Total cost,Link,Notes
-NXP NT3H2111W0FHKH NFC chip (C710403),[QTY],JLCPCB / LCSC,[UNIT],[TOTAL],https://www.lcsc.com/product-detail/C710403.html,Extended part
-KT-0805Y LED 0805 (C2296),[QTY],JLCPCB / LCSC,[UNIT],[TOTAL],https://www.lcsc.com/product-detail/C2296.html,Basic part
-47 ohm 0603 resistor (C23182),[QTY],JLCPCB / LCSC,[UNIT],[TOTAL],https://www.lcsc.com/product-detail/C23182.html,Basic part
-220nF 0603 capacitor (C21120),[QTY],JLCPCB / LCSC,[UNIT],[TOTAL],https://www.lcsc.com/product-detail/C21120.html,Basic part
+NXP NT3H2111W0FHKH NFC chip (C710403),[QTY],JLCPCB / LCSC,[UNIT],N/A,https://www.lcsc.com/product-detail/C710403.html,Extended part
+KT-0805Y LED 0805 (C2296),[QTY],JLCPCB / LCSC,[UNIT],N/A,https://www.lcsc.com/product-detail/C2296.html,Basic part
+47 ohm 0603 resistor (C23182),[QTY],JLCPCB / LCSC,[UNIT],N/A,https://www.lcsc.com/product-detail/C23182.html,Basic part
+220nF 0603 capacitor (C21120),[QTY],JLCPCB / LCSC,[UNIT],N/A,https://www.lcsc.com/product-detail/C21120.html,Basic part
 Bare PCB (5 boards),5,JLCPCB,$0.80,$4.00,https://jlcpcb.com,2 layers 88.9x50.8mm; black; HASL with lead
 PCBA setup fee (Economic),1,JLCPCB,$8.24,$8.24,https://jlcpcb.com/help/article/pcb-assembly-price,
 Stencil,1,JLCPCB,$1.55,$1.55,https://jlcpcb.com/help/article/pcb-assembly-price,
