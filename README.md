@@ -2,9 +2,9 @@
 
 A business card that is also a working NFC tag. Tap it on a phone and it opens a link. It also harvests power from the phone to light up an LED. Designed in EasyEDA.
 
-![PCB layout](pcb-layout.png)
-![3D view](3D-view-front.png)
-![3D view](3D-view-back.png)
+![PCB layout](images/pcb-layout.png)
+![3D view](images/3D-view-front.png)
+![3D view](images/3D-view-back.png)
 
 ## How it works
 
@@ -33,7 +33,7 @@ The full cost breakdown is in [`BOM.csv`](BOM.csv).
 | **Total** | **$29.00** |
 ## Schematic
 
-![Schematic](schematic-nfc.png)
+![Schematic](images/schematic-nfc.png)
 
 - The capacitor is connected between VOUT and GND.
 - The antenna is connected between the LA and LB pins.
