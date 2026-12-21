@@ -19,7 +19,7 @@ Next I'll convert the schematic to a PCB, place the parts inside the board outli
 
 ![](https://fabricate.hackclub-assets.com/b09052741c14c15452f2de3b8a4edb5dc18d1afbc0b45b890fb04aa1bfad3d9f/image-png/image.png)
 
-**Total time spent: 42m**
+**Total time spent: 1h**
 
 # December 20, 2026: Finished my NFC hacker card PCB: layout, DRC and silkscreen
 <!-- fabricate:entry 7062 -->
@@ -78,4 +78,4 @@ Next, when the board arrives, I'll write my URL to the chip with an NFC app, tes
 ![](https://fabricate.hackclub-assets.com/9a51f673867ecb96443e6fe2185adeb4fd75a0ff669ee207c4e6b63c230937d8/image-png/image.png)
 ![](https://fabricate.hackclub-assets.com/e30d70225865035b579c8f3dc879aba34b90de657aa5629ea0cd81cd285142ec/image-png/1797825236616_image.png)
 
-**Total time spent: 2h**
+**Total time spent: 2h 30m**
