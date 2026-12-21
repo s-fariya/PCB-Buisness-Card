@@ -14,11 +14,11 @@ The NFC chip (NT3H2111W0FHKH) stores a URL and gets its power from the phone's N
 
 | Ref | Qty | Part | Package | LCSC | Notes |
 |---|---|---|---|---|---|
-| U1 | 1 | NXP NT3H2111W0FHKH NFC chip | XQFN-8 (1.6x1.6) | [C710403](https://www.lcsc.com/product-detail/C710403.html) | Stores the URL and harvests power (Extended part) |
-| LED1 | 1 | KT-0805Y yellow LED (~2V) | 0805 | [C2296](https://www.lcsc.com/product-detail/C2296.html) | Lights up when a phone is nearby |
-| R1 | 1 | UNI-ROYAL 0603WAF470JT5E 47Ω resistor | 0603 | [C23182](https://www.lcsc.com/product-detail/C23182.html) | Current limit for the LED |
-| C1 | 1 | Samsung CL10B224KA8NNNC 220nF capacitor | 0603 | [C21120](https://www.lcsc.com/product-detail/C21120.html) | Connected between VOUT and GND |
-| - | 1 | NFC antenna | - | - | Not a part: copper traces on the PCB |
+| U1 | 5 | NXP NT3H2111W0FHKH NFC chip | XQFN-8 (1.6x1.6) | [C710403](https://www.lcsc.com/product-detail/C710403.html) | Stores the URL and harvests power (Extended part; included in PCBA) |
+| LED1 | 5 | KT-0805Y yellow LED (~2V) | 0805 | [C2296](https://www.lcsc.com/product-detail/C2296.html) | Lights up when a phone is nearby (included in PCBA) |
+| R1 | 5 | UNI-ROYAL 0603WAF470JT5E 47Ω resistor | 0603 | [C23182](https://www.lcsc.com/product-detail/C23182.html) | Current limit for the LED (included in PCBA) |
+| C1 | 5 | Samsung CL10B224KA8NNNC 220nF capacitor | 0603 | [C21120](https://www.lcsc.com/product-detail/C21120.html) | Connected between VOUT and GND (included in PCBA) |
+| - | 5 | NFC antenna | - | - | Copper traces on the PCB (not an assembled part) |
 
 The full cost breakdown is in [`BOM.csv`](BOM.csv).
 
@@ -26,11 +26,11 @@ The full cost breakdown is in [`BOM.csv`](BOM.csv).
 
 | Item | Cost |
 |---|---|
-| Bare PCB (2 layers, black, HASL with lead) | $4.00 |
-| Economic PCBA (parts and assembly fees) | $16.78 |
-| Shipping | $19.00 |
-| Discount | -$10.78 |
-| **Total** | **$29.00** |
+| Bare PCB (2 layers, black, 1.6mm, HASL with lead) | $4.00 |
+| Economic PCBA (top-side assembly, parts & fees) | $16.78 |
+| Shipping (estimated) | $18.30 |
+| Coupon discount | -$10.00 |
+| **Total** | **$29.08** |
 ## Schematic
 
 ![Schematic](images/schematic-nfc.png)
