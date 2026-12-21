@@ -1,13 +1,10 @@
 Item,Qty,Supplier,Unit cost,Total cost,Link,Notes
-NXP NT3H2111W0FHKH NFC chip (C710403),[QTY],JLCPCB / LCSC,$0.55,$0.55,https://www.lcsc.com/product-detail/C710403.html,Extended part
-KT-0805Y LED 0805 (C2296),[QTY],JLCPCB / LCSC,$0.01,$0.01,https://www.lcsc.com/product-detail/C2296.html,Basic part
-47 ohm 0603 resistor (C23182),[QTY],JLCPCB / LCSC,$0.01,$0.01,https://www.lcsc.com/product-detail/C23182.html,Basic part
-220nF 0603 capacitor (C21120),[QTY],JLCPCB / LCSC,$0.01,$0.01,https://www.lcsc.com/product-detail/C21120.html,Basic part
-Bare PCB (5 boards),5,JLCPCB,$0.80,$4.00,https://jlcpcb.com,2 layers 88.9x50.8mm; black; HASL with lead
-PCBA setup fee (Economic),1,JLCPCB,$8.24,$8.24,https://jlcpcb.com/help/article/pcb-assembly-price,
-Stencil,1,JLCPCB,$1.55,$1.55,https://jlcpcb.com/help/article/pcb-assembly-price,
-Extended components fee,1,JLCPCB,$3.09,$3.09,https://jlcpcb.com/help/article/pcb-assembly-price,NFC chip only
-SMT assembly,1,JLCPCB,$0.12,$0.12,https://jlcpcb.com/help/article/pcb-assembly-price,
-Nitrogen reflow soldering,1,JLCPCB,$0.91,$0.91,https://jlcpcb.com/help/article/pcb-assembly-price,
-Shipping,1,JLCPCB,$18.30,$18.30,https://jlcpcb.com,Estimated
-Total including shipping,,,,$29.08,,Final price at checkout (after $10.00 discount)
+NXP NT3H2111W0FHKH NFC chip (C710403),5,JLCPCB / LCSC,$0.55,$0.00,https://www.lcsc.com/product-detail/C710403.html,Included in Economic PCBA total
+KT-0805Y LED 0805 (C2296),5,JLCPCB / LCSC,$0.01,$0.00,https://www.lcsc.com/product-detail/C2296.html,Included in Economic PCBA total
+47 ohm 0603 resistor (C23182),5,JLCPCB / LCSC,$0.01,$0.00,https://www.lcsc.com/product-detail/C23182.html,Included in Economic PCBA total
+220nF 0603 capacitor (C21120),5,JLCPCB / LCSC,$0.01,$0.00,https://www.lcsc.com/product-detail/C21120.html,Included in Economic PCBA total
+Bare PCB (5 boards),5,JLCPCB,$0.80,$4.00,https://jlcpcb.com,Black 1.6mm HASL with lead
+Economic PCBA (5 boards),5,JLCPCB,$3.36,$16.78,https://jlcpcb.com,Assemble top side
+Shipping,1,JLCPCB,$18.30,$18.30,https://jlcpcb.com,Estimated shipping
+Coupon discount,1,JLCPCB,-$10.00,-$10.00,https://jlcpcb.com,Checkout coupon
+Total including shipping,,,,$29.08,,Matches JLCPCB cart subtotal
